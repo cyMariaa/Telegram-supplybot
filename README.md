@@ -8,13 +8,12 @@
 
 ## 项目截图
 
-![机器人首页](assets/01-home.png)
+![机器人首页](assets/01.png)
 
-![供需发布](assets/02-publish.png)
+![供需发布](assets/02.png)
 
-![频道发布效果](assets/03-channel.png)
+![频道发布效果](assets/03.png)
 
-![个人中心](assets/04-profile.png)
 
 ## 主要功能
 
