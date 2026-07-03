@@ -1,5 +1,7 @@
 # Telegram 供需广告发布机器人
 
+[🤖 演示机器人](https://t.me/maria01_supplyBot) · [💬 商务合作](https://t.me/cy_MariaBuild) · [📢 项目频道](https://t.me/Maria_Build)
+
 > 本仓库仅用于项目功能展示与商务合作介绍，不提供核心源码、数据库及一键安装包。
 
 一套适用于 Telegram 供需频道、广告频道和资源对接场景的自动发布机器人。
@@ -75,7 +77,7 @@
 
 💬 [联系商务合作](https://t.me/cy_MariaBuild)
 
-📢 [进入项目频道](https://t.me/Maria_Build)
+📢 [TG项目频道](https://t.me/Maria_Build)
 
 ## 使用声明
 
