@@ -71,9 +71,11 @@
 
 ## 演示与合作
 
-- 演示机器人：`@maria01_supplyBot`
-- 商务合作：`@cy_MariaBuild`
-- Telegram 频道：`@Maria_Build`
+🤖 [点击体验演示机器人](https://t.me/maria01_supplyBot)
+
+💬 [联系商务合作](https://t.me/cy_MariaBuild)
+
+📢 [进入项目频道](https://t.me/Maria_Build)
 
 ## 使用声明
 
